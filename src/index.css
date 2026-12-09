@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6e42e5;
+  --color-on-primary: #ffffff;
+  --color-primary-light: #c5b4f5;
+  --color-primary-wash: #f5f2fd;
+  --color-ink: #0f0f0f;
+  --color-ink-body: #545454;
+  --color-ink-muted: #757575;
+  --color-canvas: #ffffff;
+  --color-band: #f5f5f5;
+  --color-divider: #ededed;
+  --color-border: #e3e3e3;
+  --color-green: #07794c;
+  --color-green-wash: #edf7f2;
+  --color-teal: #0b5459;
+  --color-yellow: #ffc247;
+  --color-yellow-wash: #fff8e6;
+  --color-dark-chip: #262626;
+
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+:root {
+  font-family: var(--font-body);
+  color: #0f0f0f;
+  background-color: #f2f2f5;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer base {
+  button:focus:not(:focus-visible),
+  a:focus:not(:focus-visible),
+  [role="checkbox"]:focus:not(:focus-visible),
+  [role="radio"]:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  [role="checkbox"]:focus-visible,
+  [role="radio"]:focus-visible {
+    outline: 2px solid #6e42e5;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.material-symbols-outlined {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1em;
+  height: 1em;
+  overflow: hidden;
+  white-space: nowrap;
+  flex-shrink: 0;
+  line-height: 1;
+  user-select: none;
+  vertical-align: middle;
+}
+
+html:not(.icons-ready) .material-symbols-outlined {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.icon-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom scrollbar hiding & silky mobile scroll momentum */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+}
+
+/* Strictly GPU-composited keyframes (transform & opacity only) */
+@keyframes shimmerOpacity {
+  0%, 100% { opacity: 0.48; }
+  50% { opacity: 0.88; }
+}
+
+@keyframes waveBar {
+  0%, 100% { transform: scaleY(0.32); }
+  50% { transform: scaleY(1); }
+}
+
+@keyframes ringExpandOnce {
+  0% { transform: scale(0.84); opacity: 0.55; }
+  100% { transform: scale(1.48); opacity: 0; }
+}
+
+@keyframes sparkleAccent {
+  0% { opacity: 0; transform: scale(0.5); }
+  55% { opacity: 0.95; transform: scale(1.08); }
+  100% { opacity: 0.72; transform: scale(1); }
+}
+
+.animate-shimmer {
+  animation: shimmerOpacity 1.3s ease-in-out infinite;
+  will-change: opacity;
+}
+
+.animate-wave-bar {
+  transform-origin: center;
+  animation: waveBar 0.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-ring-once {
+  animation: ringExpandOnce 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.animate-sparkle-once {
+  animation: sparkleAccent 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+/* Accessibility: Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
