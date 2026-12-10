@@ -248,9 +248,9 @@ export const AiRecommendationScreen: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => handleNotForMe(rec)}
-                      className="text-[13px] font-semibold text-[#545454] hover:text-[#0f0f0f] px-[8px] py-[4px] transition-colors"
+                      className="min-h-[44px] text-[14px] font-semibold text-[#545454] hover:text-[#0f0f0f] px-[12px] flex items-center justify-center transition-colors"
                     >
-                      Not for me
+                      {t.notForMe}
                     </button>
                   </div>
                 </motion.article>
@@ -334,9 +334,9 @@ export const AiRecommendationScreen: React.FC = () => {
           <button
             type="button"
             onClick={() => handleNotForMe(primaryRec)}
-            className="w-full min-h-[36px] text-[13px] font-semibold text-[#545454] hover:text-[#0f0f0f] px-[12px] flex items-center justify-center transition-colors"
+            className="w-full min-h-[44px] text-[14px] font-semibold text-[#545454] hover:text-[#0f0f0f] px-[12px] flex items-center justify-center transition-colors"
           >
-            Not for me
+            {t.notForMe}
           </button>
           <BottomSafeArea />
         </footer>

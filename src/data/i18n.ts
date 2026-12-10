@@ -82,6 +82,7 @@ export interface LanguagePack {
   exploreService: string;
   saveForLater: string;
   savedLabel: string;
+  notForMe: string;
   noServiceHeadline: string;
   wantReminder: string;
   wantReminderDesc: string;
@@ -134,6 +135,7 @@ export const I18N: Record<Language, LanguagePack> = {
     exploreService: 'Explore service',
     saveForLater: 'Save for later',
     savedLabel: 'Saved',
+    notForMe: 'Not for me',
     noServiceHeadline: "You're all set for now.",
     wantReminder: 'Want a reminder later?',
     wantReminderDesc: 'Add a reminder to your calendar.',
@@ -332,6 +334,7 @@ export const I18N: Record<Language, LanguagePack> = {
     exploreService: 'सेवा देखें',
     saveForLater: 'बाद के लिए सेव करें',
     savedLabel: 'सेव किया गया',
+    notForMe: 'मेरे लिए नहीं',
     noServiceHeadline: 'अभी सब ठीक है।',
     wantReminder: 'क्या बाद में रिमाइंडर चाहिए?',
     wantReminderDesc: 'अपने कैलेंडर में रिमाइंडर जोड़ें।',
@@ -530,6 +533,7 @@ export const I18N: Record<Language, LanguagePack> = {
     exploreService: 'Explore service',
     saveForLater: 'Save for later',
     savedLabel: 'Saved',
+    notForMe: 'Mere liye nahi',
     noServiceHeadline: 'Abhi sab theek hai.',
     wantReminder: 'Baad ke liye reminder chahiye?',
     wantReminderDesc: 'Apne calendar mein reminder add karein.',

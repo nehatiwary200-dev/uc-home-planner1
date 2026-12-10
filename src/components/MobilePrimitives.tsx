@@ -10,7 +10,7 @@ export const PROTOTYPE_FOOTER_TEXT =
 export const StatusBar: React.FC<{ light?: boolean }> = ({ light = false }) => {
   return (
     <div
-      className={`h-[44px] px-[16px] pt-[12px] flex items-center justify-between text-[12px] font-semibold shrink-0 select-none ${
+      className={`hidden sm:flex h-[44px] px-[16px] pt-[12px] items-center justify-between text-[12px] font-semibold shrink-0 select-none ${
         light ? 'text-white' : 'text-[#0f0f0f]'
       }`}
     >
@@ -25,8 +25,8 @@ export const StatusBar: React.FC<{ light?: boolean }> = ({ light = false }) => {
 };
 
 export const BottomSafeArea: React.FC<{ className?: string }> = ({ className = 'bg-white' }) => (
-  <div className={`h-[26px] pb-[6px] flex items-end justify-center shrink-0 ${className}`}>
-    <div className="w-[128px] h-[4.5px] rounded-full bg-[#0f0f0f]/20" />
+  <div className={`h-[12px] sm:h-[26px] sm:pb-[6px] flex items-end justify-center shrink-0 ${className}`}>
+    <div className="hidden sm:block w-[128px] h-[4.5px] rounded-full bg-[#0f0f0f]/20" />
   </div>
 );
 
