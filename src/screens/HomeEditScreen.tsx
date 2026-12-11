@@ -608,7 +608,7 @@ export const HomeEditScreen: React.FC = () => {
       serviceId: item.serviceId,
       title: localizedTitle,
       category: card?.tag || item.category,
-      note: item.note || `${localizedTitle} — reminder from The Home Edit`,
+      note: item.note || `${localizedTitle} — reminder from Home Planner`,
       description: localizedSuggestion,
       image: item.image,
       source: 'home-edit',

@@ -122,12 +122,12 @@ export function buildIcsContent(params: {
     .replace(/[-:]/g, '')
     .replace(/\.\d{3}Z$/, 'Z');
 
-  const uid = params.uid || `uc-care-${Date.now()}@urbancompany-prototype.local`;
+  const uid = params.uid || `uc-home-planner-${Date.now()}@urbancompany-prototype.local`;
 
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Urban Company Personalised Care//Prototype//EN',
+    'PRODID:-//UC Home Planner//Prototype//EN',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     'BEGIN:VEVENT',
@@ -135,7 +135,7 @@ export function buildIcsContent(params: {
     `DTSTAMP:${stamp}`,
     `DTSTART:${dtStart}`,
     `DTEND:${dtEnd}`,
-    `SUMMARY:${escapeIcsText(`Home care reminder: ${params.title}`)}`,
+    `SUMMARY:${escapeIcsText(`UC Home Planner reminder: ${params.title}`)}`,
     `DESCRIPTION:${escapeIcsText(params.description)}`,
     'BEGIN:VALARM',
     'ACTION:DISPLAY',
@@ -165,7 +165,7 @@ export function downloadIcsReminder(params: {
     .replace(/(^-|-$)/g, '')
     .slice(0, 40);
   link.href = url;
-  link.download = `home-care-${safeSlug || 'reminder'}.ics`;
+  link.download = `uc-home-planner-${safeSlug || 'reminder'}.ics`;
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);

@@ -167,7 +167,7 @@ export const AiUnsupportedScreen: React.FC = () => {
           </h1>
           <p className="text-[14px] leading-[21px] text-[#545454] mt-[8px] text-pretty">
             {info?.explanation ||
-              "Urban Company Personalised Care helps with in-home services like cleaning, plumbing, electrical, and appliance care. Requests outside home care aren't supported here."}
+              "UC Home Planner helps with in-home services like cleaning, plumbing, electrical, and appliance care. Requests outside home care aren't supported here."}
           </p>
         </div>
         <div className="bg-[#f5f5f5] rounded-[8px] p-[12px] border border-[#e3e3e3]">

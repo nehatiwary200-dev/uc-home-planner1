@@ -141,9 +141,9 @@ export const ReminderScreen: React.FC = () => {
     const uidPart = existingNeed?.id || target.serviceId || 'planned';
     downloadIcsReminder({
       title: target.title,
-      description: `Urban Company Personalised Care reminder.\nSaved note: ${target.note}\nCategory: ${target.category}`,
+      description: `UC Home Planner reminder.\nSaved note: ${target.note}\nCategory: ${target.category}`,
       dateISO: iso,
-      uid: `uc-care-${uidPart}@urbancompany-prototype.local`,
+      uid: `uc-home-planner-${uidPart}@urbancompany-prototype.local`,
     });
     trackEvent('ics_exported', { source: 'reminder_screen', dateISO: iso });
     setDownloadedOnce(true);

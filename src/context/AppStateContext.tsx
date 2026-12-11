@@ -38,7 +38,7 @@ import type {
   ToastMessage,
 } from '../types';
 
-const STORAGE_KEY = 'uc_v5_personalised_care_state';
+const STORAGE_KEY = 'uc_v5_home_planner_state';
 const SESSION_APP_DISCOVERY_KEY = 'uc_v5_app_discovery_dismissed';
 const SESSION_BOOKING_DISCOVERY_KEY = 'uc_v5_booking_discovery_dismissed';
 
@@ -133,7 +133,7 @@ interface AppContextValue {
   openHazardousGuidance: (noteText: string) => void;
   retryLastAiRequest: () => Promise<void>;
 
-  // Home Edit (Swipe Categories -> Your Selections)
+  // Home Planner (Swipe Categories -> Your Selections)
   homeEdit: HomeEditState;
   setHomeEditChoice: (cardId: string, choice: HomeEditChoice, advance?: boolean) => void;
   setHomeEditIndex: (index: number) => void;
@@ -251,7 +251,7 @@ export const AppStateProvider: React.FC<{ children: React.ReactNode }> = ({ chil
 
   const currentScreen = history[history.length - 1] || 'home';
 
-  // Idle preload of all 8 Home Edit card images so swipe transitions never flicker or blank-frame
+  // Idle preload of all 8 Home Planner card images so swipe transitions never flicker or blank-frame
   useEffect(() => {
     const urls = [
       ASSETS.cardHomeCleaning,
@@ -805,7 +805,7 @@ export const AppStateProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     [pendingReminderDraft, saveNeed]
   );
 
-  // Home Edit Actions (Swipe Categories -> Your Selections)
+  // Home Planner Actions (Swipe Categories -> Your Selections)
   const setHomeEditChoice = useCallback(
     (cardId: string, choice: HomeEditChoice, advance = true) => {
       setHomeEdit((prev) => {

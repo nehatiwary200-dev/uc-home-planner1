@@ -44,8 +44,8 @@ export const DEFAULT_SAFETY_STEPS = [
 ];
 
 /**
- * Safely migrates persisted Home Edit state without touching unrelated savedNeeds or bookings.
- * Older Home Edit schemas (v1/v2) are cleanly reset to the streamlined v3 initial state.
+ * Safely migrates persisted Home Planner state without touching unrelated savedNeeds or bookings.
+ * Older Home Planner schemas (v1/v2) are cleanly reset to the streamlined v3 initial state.
  */
 export function migrateHomeEditState(raw: unknown): HomeEditState {
   if (!raw || typeof raw !== 'object') {
@@ -156,7 +156,7 @@ export function buildSelectionItems(
       category: card.tag,
       suggestion: card.contextualSuggestion,
       image: card.image,
-      note: prev?.note || `${card.tag} — selected in The Home Edit`,
+      note: prev?.note || `${card.tag} — selected in Home Planner`,
       status: prev?.status || 'pending',
       serviceId: prev?.serviceId,
       scheduledServiceTitle: prev?.scheduledServiceTitle,

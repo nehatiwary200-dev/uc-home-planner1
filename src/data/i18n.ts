@@ -148,7 +148,7 @@ export const I18N: Record<Language, LanguagePack> = {
     safetyHeader: 'Safety guidance',
     safetyStepsTitle: 'Immediate safety steps',
     homeEdit: {
-      title: 'The Home Edit',
+      title: 'Home Planner',
       skip: 'Skip',
       select: 'Select',
       undo: 'Undo',
@@ -347,7 +347,7 @@ export const I18N: Record<Language, LanguagePack> = {
     safetyHeader: 'सुरक्षा मार्गदर्शन',
     safetyStepsTitle: 'तुरंत सुरक्षा कदम',
     homeEdit: {
-      title: 'द होम एडिट',
+      title: 'होम प्लानर',
       skip: 'छोड़ें',
       select: 'चुनें',
       undo: 'पीछे जाएं',
@@ -546,7 +546,7 @@ export const I18N: Record<Language, LanguagePack> = {
     safetyHeader: 'Safety guidance',
     safetyStepsTitle: 'Immediate safety steps',
     homeEdit: {
-      title: 'The Home Edit',
+      title: 'Home Planner',
       skip: 'Skip',
       select: 'Select',
       undo: 'Undo',

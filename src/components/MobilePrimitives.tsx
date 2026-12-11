@@ -283,7 +283,7 @@ export const AccountMenuSheet: React.FC = () => {
                     </span>
                   </span>
                   <div>
-                    <p className="text-[14px] font-semibold text-[#0f0f0f]">The Home Edit</p>
+                    <p className="text-[14px] font-semibold text-[#0f0f0f]">Home Planner</p>
                     <p className="text-[12px] text-[#545454]">Swipe home care check-in cards</p>
                   </div>
                 </div>

@@ -765,12 +765,12 @@ export const DevWorkspace: React.FC = () => {
                 sub={`Dismissed: ${analyticsSummary.discoveryPostBookingDismissed}`}
               />
               <MetricTile
-                label="Home Edit funnel"
+                label="Home Planner funnel"
                 value={`${analyticsSummary.homeEditCompleted} / ${analyticsSummary.homeEditStarted}`}
                 sub={`Abandoned: ${analyticsSummary.homeEditAbandoned} · Refined: ${analyticsSummary.homeEditRefinementsCompleted}`}
               />
               <MetricTile
-                label="Home Edit actions"
+                label="Home Planner actions"
                 value={`${analyticsSummary.homeEditNeedHelp} selected`}
                 sub={`Skipped: ${analyticsSummary.homeEditAllGood}`}
               />

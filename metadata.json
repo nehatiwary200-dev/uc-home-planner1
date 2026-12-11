@@ -1,6 +1,6 @@
 {
-  "name": "Urban Company — Personalised Care",
-  "description": "Concept prototype for Urban Company Personalised Care featuring The Home Edit discovery, multilingual AI care matching, voice dictation, simulated booking, and For Your Home reminders.",
+  "name": "UC Home Planner",
+  "description": "Discover, plan and manage your home service needs.",
   "requestFramePermissions": ["microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

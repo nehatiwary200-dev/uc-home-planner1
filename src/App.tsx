@@ -130,15 +130,15 @@ const DesktopCompanionControls: React.FC = () => {
           </div>
           <div>
             <p className="font-display text-[15px] font-bold text-[#0f0f0f]">
-              Personalised Care
+              UC Home Planner
             </p>
             <p className="text-[12px] text-[#545454]">390 × 844 mobile prototype</p>
           </div>
         </div>
 
         <p className="text-[13px] leading-[19px] text-[#545454]">
-          Explore the mobile journey inside the preview frame — automatic discovery reveals, The
-          Home Edit swipe cards, multilingual voice dictation, live Gemini matching, simulated
+          Explore the mobile journey inside the preview frame — automatic discovery reveals, Home
+          Planner swipe cards, multilingual voice dictation, live Gemini matching, simulated
           bookings, and .ics reminders.
         </p>
 
@@ -174,7 +174,7 @@ const DesktopCompanionControls: React.FC = () => {
                 : 'text-[#0f0f0f] hover:bg-[#f5f5f5]'
             }`}
           >
-            <span>The Home Edit</span>
+            <span>Home Planner</span>
             <span className="material-symbols-outlined text-[17px]" aria-hidden="true">
               style
             </span>

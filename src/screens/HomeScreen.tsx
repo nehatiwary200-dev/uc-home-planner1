@@ -274,7 +274,7 @@ export const HomeScreen: React.FC = () => {
                   }}
                   className="w-full min-h-[44px] px-[12px] rounded-[8px] bg-[#f5f2fd] text-[#6e42e5] text-[13px] font-semibold flex items-center justify-between hover:bg-[#ebe4fb] transition-colors"
                 >
-                  <span>Describe &ldquo;{searchQuery.trim()}&rdquo; with Personalised Care</span>
+                  <span>Describe &ldquo;{searchQuery.trim()}&rdquo; with UC Home Planner</span>
                   <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                     auto_awesome
                   </span>

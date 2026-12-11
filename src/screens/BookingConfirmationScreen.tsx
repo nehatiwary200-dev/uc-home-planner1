@@ -22,7 +22,7 @@ export const BookingConfirmationScreen: React.FC = () => {
   const [showSheet, setShowSheet] = useState(false);
 
   // Trigger post-booking discovery bottom sheet automatically once per session after booking placement
-  // Suppress when returning to an active Home Edit care plan
+  // Suppress when returning to an active Home Planner care plan
   useEffect(() => {
     if (!justPlacedBooking || bookingDiscoveryDismissed || returnToPlan) {
       setShowSheet(false);

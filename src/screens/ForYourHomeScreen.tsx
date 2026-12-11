@@ -128,7 +128,7 @@ export const ForYourHomeScreen: React.FC = () => {
               onClick={() => navigate('home-edit')}
               className="w-full min-h-[44px] bg-white text-[#6e42e5] border border-[#c5b4f5] font-semibold text-[14px] rounded-[8px] px-[16px] flex items-center justify-center hover:bg-[#f5f2fd] active:scale-[0.98] transition-all"
             >
-              Explore The Home Edit
+              Explore Home Planner
             </button>
             <BottomSafeArea />
           </footer>
@@ -337,9 +337,9 @@ export const ForYourHomeScreen: React.FC = () => {
                           if (!rem.reminderDateISO) return;
                           downloadIcsReminder({
                             title: rem.title,
-                            description: `Home care reminder: ${rem.note}`,
+                            description: `UC Home Planner reminder: ${rem.note}`,
                             dateISO: rem.reminderDateISO,
-                            uid: `uc-care-${rem.id}@urbancompany-prototype.local`,
+                            uid: `uc-home-planner-${rem.id}@urbancompany-prototype.local`,
                           });
                           trackEvent('ics_exported', {
                             source: 'for_your_home',
