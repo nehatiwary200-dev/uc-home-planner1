@@ -133,10 +133,10 @@ export const AppOpenDiscoveryOverlay: React.FC<AppOpenDiscoveryOverlayProps> = (
                 id="app-open-reveal-headline"
                 className="font-display text-[22px] leading-[29px] font-semibold text-[#0f0f0f] text-balance"
               >
-                Your home has more stories to tell.
+                Hello, happier home!
               </h2>
               <p className="text-[14px] leading-[20px] text-[#545454] text-pretty">
-                Discover what needs attention and find the right care for your home.
+                A few quick swipes to discover what could make your home even better.
               </p>
 
               <button
@@ -144,7 +144,7 @@ export const AppOpenDiscoveryOverlay: React.FC<AppOpenDiscoveryOverlayProps> = (
                 onClick={onDiscover}
                 className="mt-[10px] w-full min-h-[48px] bg-[#6e42e5] text-white font-semibold text-[14px] rounded-[8px] px-[16px] flex items-center justify-center gap-[8px] shadow-xs hover:bg-[#5e34d4] active:scale-[0.98] transition-transform duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6e42e5]"
               >
-                <span>Discover now</span>
+                <span>Let's discover</span>
                 <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
                   arrow_forward
                 </span>
